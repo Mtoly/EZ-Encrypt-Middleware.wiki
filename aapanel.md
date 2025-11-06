@@ -61,7 +61,7 @@ AES_KEY=4c6f8e5f9467dc71                   # 必须与前端一致 (16 位 16进
 
 添加进程守护，让中间件常驻运行：
 
-```
+```bash
 # Name
 ez-api
 
@@ -74,7 +74,8 @@ root
 # Start command
 /root/ez-api
 ```
-<img width="1180" height="599" alt="485433050-bbb5335d-0a29-4ef4-bc27-f6fbb4b1914c" src="https://github.com/user-attachments/assets/6fb7b42e-f12d-4974-b0c3-8ddafecafca3" />
+```
+<img width="1180" height="599" alt="宝塔进程守护管理器" src="https://github.com/user-attachments/assets/6fb7b42e-f12d-4974-b0c3-8ddafecafca3" />
 ---
 
 ### 4. 宝塔反向代理
